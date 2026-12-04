@@ -966,13 +966,13 @@ img,video{max-width:100%;height:auto}
       </div>
     </div>
 
-    <!-- Teacher Settings Modal (Up to 40 Questions + Vocab Bank) -->
+    <!-- Teacher Settings Modal (Unlimited Questions + Vocab Bank) -->
     <div id="teacher-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
       <div class="w-full max-w-3xl max-h-[90vh] flex flex-col rounded-3xl bg-slate-900 border border-slate-700 shadow-2xl overflow-hidden">
         <div class="px-5 py-3.5 border-b border-slate-800 flex items-center justify-between bg-slate-950/60">
           <div class="flex items-center gap-2">
             <i data-lucide="settings-2" class="w-5 h-5 text-amber-400"></i>
-            <h2 class="text-sm sm:text-base font-extrabold text-white">Cài đặt Câu hỏi (1–8) & Từ vựng</h2>
+            <h2 class="text-sm sm:text-base font-extrabold text-white">Cài đặt Câu hỏi & Từ vựng</h2>
           </div>
           <button id="btn-close-teacher" type="button" class="p-1.5 rounded-lg hover:bg-slate-800 text-slate-400 hover:text-white transition">
             <i data-lucide="x" class="w-5 h-5"></i>
@@ -981,7 +981,7 @@ img,video{max-width:100%;height:auto}
 
         <div class="px-5 pt-2.5 border-b border-slate-800 flex gap-2 bg-slate-900">
           <button id="tab-teacher-quiz" type="button" class="px-4 py-2 text-xs sm:text-sm font-bold border-b-2 border-sky-400 text-sky-300">
-            Câu hỏi (1–8)
+            Câu hỏi
           </button>
           <button id="tab-teacher-vocab" type="button" class="px-4 py-2 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-400 hover:text-white">
             Từ vựng & Ảnh
@@ -993,7 +993,7 @@ img,video{max-width:100%;height:auto}
           <div id="panel-teacher-quiz" class="space-y-4">
             <div class="p-3.5 rounded-xl bg-emerald-900/30 border border-emerald-500/40 space-y-2">
               <div class="flex flex-wrap items-center gap-2">
-                <span class="text-sm font-black text-emerald-200 mr-auto">Excel (tối đa 8 câu)</span>
+                <span class="text-sm font-black text-emerald-200 mr-auto">Excel (không giới hạn câu)</span>
                 <button id="btn-quiz-template" type="button" class="px-3 py-1.5 rounded-lg bg-white text-slate-900 text-xs font-black hover:bg-emerald-100 transition">⬇ Tải file mẫu</button>
                 <label class="px-3 py-1.5 rounded-lg bg-emerald-400 text-slate-950 text-xs font-black hover:bg-emerald-300 transition cursor-pointer">
                   <input id="inp-quiz-excel" type="file" accept=".xlsx,.xls,.csv" class="hidden" />📥 Nhập Excel
@@ -1002,7 +1002,7 @@ img,video{max-width:100%;height:auto}
                 <button id="btn-clear-quiz" type="button" class="px-3 py-1.5 rounded-lg bg-rose-500/20 border border-rose-400/50 text-rose-200 text-xs font-black hover:bg-rose-500/30 transition">Xóa tất cả câu</button>
               </div>
               <button id="btn-play-quiz-mode" type="button" class="w-full mt-1 px-4 py-2.5 rounded-xl bg-sky-300 hover:bg-sky-200 text-slate-900 text-sm font-black transition">▶ Lưu &amp; chơi chế độ ① Câu hỏi (1 càng, nhiều đội)</button>
-              <div class="text-[11px] text-emerald-100/80">Số câu tùy ý từ 1 đến 8 — các ô số 2 bên sẽ tự hiện đúng số câu.</div>
+              <div class="text-[11px] text-emerald-100/80">Số câu không giới hạn — các ô số 2 bên sẽ tự hiện đúng số câu.</div>
             </div>
             <div class="p-3.5 rounded-xl bg-slate-800/60 border border-slate-700 space-y-2.5">
               <input id="inp-q-text" type="text" placeholder="Nhập nội dung câu hỏi..." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-400" />
@@ -1035,7 +1035,7 @@ img,video{max-width:100%;height:auto}
 
             <div>
               <div class="flex items-center justify-between mb-2">
-                <span class="text-xs font-bold text-slate-400">Tổng: <span id="count-quiz">0</span> / 8 câu</span>
+                <span class="text-xs font-bold text-slate-400">Tổng: <span id="count-quiz">0</span> câu</span>
                 <div class="flex items-center gap-3">
                   <button id="btn-reset-used" type="button" class="text-xs text-cyan-300 hover:underline">Xóa dấu ✓</button>
                   <button id="btn-reset-quiz" type="button" class="text-xs text-amber-400 hover:underline">Khôi phục 8 câu mẫu</button>
@@ -1049,7 +1049,7 @@ img,video{max-width:100%;height:auto}
           <div id="panel-teacher-vocab" class="hidden space-y-4">
             <div class="p-3.5 rounded-xl bg-emerald-900/30 border border-emerald-500/40 space-y-2">
               <div class="flex flex-wrap items-center gap-2">
-                <span class="text-sm font-black text-emerald-200 mr-auto">Excel từ vựng (tối đa 8 từ)</span>
+                <span class="text-sm font-black text-emerald-200 mr-auto">Excel từ vựng (không giới hạn từ)</span>
                 <button id="btn-vocab-template" type="button" class="px-3 py-1.5 rounded-lg bg-white text-slate-900 text-xs font-black hover:bg-emerald-100 transition">⬇ Tải file mẫu</button>
                 <label class="px-3 py-1.5 rounded-lg bg-emerald-400 text-slate-950 text-xs font-black hover:bg-emerald-300 transition cursor-pointer">
                   <input id="inp-vocab-excel" type="file" accept=".xlsx,.xls,.csv" class="hidden" />📥 Nhập Excel
@@ -1192,6 +1192,27 @@ img,video{max-width:100%;height:auto}
     (function () {
       'use strict';
 
+      // ==================== CROSS-DEVICE SYNC (Pages Function /api/state, D1) ====================
+      // Pull synced values before the game reads localStorage; localStorage stays the local cache.
+      const SYNC_KEYS_V1 = ['lg_team_count', 'lg_quiz_claws', 'lg_lang', 'lgdemo_perside_v1', 'lgdemo_vocab_v1', 'lgdemo_quiz_v1'];
+      function syncPull() {
+        try {
+          const xhr = new XMLHttpRequest();
+          xhr.open('GET', '/api/state', false); // same-origin, small payload, needed before first render
+          xhr.send(null);
+          if (xhr.status !== 200) return;
+          const remote = JSON.parse(xhr.responseText || '{}');
+          SYNC_KEYS_V1.forEach((k) => { if (typeof remote[k] === 'string') { try { localStorage.setItem(k, remote[k]); } catch (e) {} } });
+        } catch (e) { /* offline or not deployed with the API: use local cache */ }
+      }
+      function syncPush(key, value) {
+        if (!SYNC_KEYS_V1.includes(key)) return;
+        try {
+          fetch('/api/state', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key, value }), keepalive: true }).catch(() => {});
+        } catch (e) {}
+      }
+      syncPull();
+
       // ==================== 40 DEFAULT CLASSROOM QUESTIONS ====================
       const DEFAULT_QUIZ = [
         { id: 'q1', q: 'Which planet is known as the Red Planet?', options: ['Venus', 'Mars', 'Jupiter', 'Saturn'], correct: 1 },
@@ -1264,22 +1285,6 @@ img,video{max-width:100%;height:auto}
           });
         } catch (e) { keys.forEach((k) => { try { localStorage.setItem(k, JSON.stringify(_teacherBanks[k])); } catch (e2) {} }); }
       }
-      /* DEMO_LIMITS: free demo = up to 8 words and 10 questions */
-      const FREE_MAX_Q = 8, FREE_MAX_V = 8;
-      function demoLimit(kind) {
-        if (document.getElementById('demo-limit-modal')) return;
-        const o = document.createElement('div'); o.id = 'demo-limit-modal';
-        o.style.cssText = 'position:fixed;inset:0;z-index:2147483000;background:rgba(60,20,60,.6);display:flex;align-items:center;justify-content:center;padding:16px;font-family:system-ui,sans-serif';
-        const what = kind === 'v' ? FREE_MAX_V + ' words' : FREE_MAX_Q + ' questions';
-        o.innerHTML = '<div style="background:#fff;border:3px solid #ff8ac4;border-radius:22px;max-width:440px;width:100%;padding:22px 22px 18px;text-align:center;color:#573963;box-shadow:0 20px 60px rgba(0,0,0,.35)">' +
-          '<div style="font-size:40px">\uD83C\uDF81</div><h3 style="margin:6px 0 8px;font:900 20px system-ui;color:#e0559c">Free demo limit reached</h3>' +
-          '<p style="margin:0 0 14px;font:600 14px/1.5 system-ui">The free demo holds up to <b>' + what + '</b>. Members can add up to <b>40 questions</b>, import from Excel and the library with pictures, create natural voices, save, and make class copies.</p>' +
-          '<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><a href="https://zalo.me/0932922984" target="_blank" rel="noopener" style="padding:10px 16px;border-radius:14px;background:#ff6fae;color:#fff;font:900 14px system-ui;text-decoration:none">\uD83D\uDCAC CONTACT ON ZALO</a>' +
-          '<button type="button" id="demo-limit-x" style="padding:10px 16px;border-radius:14px;border:2px solid #c9a6dd;background:#fff;color:#573963;font:800 14px system-ui;cursor:pointer">Keep playing</button></div></div>';
-        document.body.appendChild(o);
-        document.getElementById('demo-limit-x').onclick = () => o.remove();
-        o.addEventListener('click', (e) => { if (e.target === o) o.remove(); });
-      }
       function loadStorage(key, fallback) {
         try {
           if (BIG_KEYS_V412107[key] && window.__EPE_TEACHER_SAVE__ && Array.isArray(_teacherBanks[key]) && _teacherBanks[key].length > 0) return JSON.parse(JSON.stringify(_teacherBanks[key]));
@@ -1298,6 +1303,7 @@ img,video{max-width:100%;height:auto}
           return;
         }
         try { localStorage.setItem(key, JSON.stringify(data)); } catch (e) {}
+        syncPush(key, JSON.stringify(data));
       }
       window.addEventListener('pagehide', () => { try { if (_bankSaveT) flushBanks(); } catch (e) {} });
 
@@ -1404,7 +1410,7 @@ img,video{max-width:100%;height:auto}
         mode: 'quiz',
         vocabDir: 'word-to-img',
         scores: { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0 },
-        teamCount: (() => { try { return Math.max(2, Math.min(10, parseInt(localStorage.getItem('lg_team_count') || '4', 10) || 4)); } catch (e) { return 4; } })(),
+        teamCount: (() => { try { return Math.max(2, parseInt(localStorage.getItem('lg_team_count') || '4', 10) || 4); } catch (e) { return 4; } })(),
         activeTeam: 1,
         quizClaws: (() => { try { return localStorage.getItem('lg_quiz_claws') === '1' ? 1 : 2; } catch (e) { return 2; } })(),
         clawTeam: { 1: 1, 2: 2 },
@@ -1420,8 +1426,8 @@ img,video{max-width:100%;height:auto}
         timerSec: 0,
         timerHandle: null,
         usedQuestions: new Set(),
-        quizBank: loadStorage('lgdemo_quiz_v1', DEFAULT_QUIZ).slice(0, FREE_MAX_Q),
-        vocabBank: loadStorage('lgdemo_vocab_v1', DEFAULT_VOCAB).slice(0, FREE_MAX_V),
+        quizBank: loadStorage('lgdemo_quiz_v1', DEFAULT_QUIZ),
+        vocabBank: loadStorage('lgdemo_vocab_v1', DEFAULT_VOCAB),
         currentVocabTarget: null,
         vocabPerSide: (() => { let n = 5; try { n = parseInt(localStorage.getItem('lgdemo_perside_v1'), 10); } catch (e) {} return n >= 2 && n <= 6 ? n : 5; })(),
         cameraPreset: 0,
@@ -1536,12 +1542,12 @@ img,video{max-width:100%;height:auto}
       };
 
       let toastTimer = null;
-      const I18N_EN = {"+ Thêm câu": "+ Add question", "+ Thêm từ": "+ Add word", "/ 8 câu": "/ 40 questions", "Bật/Tắt âm thanh": "Sound on/off", "Chơi thử": "Free play", "Chơi thử: mở khóa 2 càng, gắp không giới hạn (WASD+Space / Mũi tên+Enter / chuột)": "Free play: both claws unlocked, unlimited grabs (WASD+Space / Arrows+Enter / mouse)", "Chờ kết nối": "Waiting", "CÂU 1": "QUESTION 1", "Cài đặt Câu hỏi (1–8) & Từ vựng": "Questions (1–40) & Vocabulary", "Cài đặt câu hỏi & từ vựng": "Questions & vocabulary settings", "Câu hỏi (1–8)": "Questions (1–40)", "Cập nhật QR": "Update QR", "Dán link web Cloudflare Pages (vd: https://game.pages.dev)": "Paste the game web link (e.g. https://game.pages.dev)", "Dùng chuột lái Đội 1": "Mouse steers Team 1", "Dùng chuột lái Đội 2": "Mouse steers Team 2", "GẮP CẢ 2 ĐỘI (30s)": "BOTH TEAMS GRAB (30s)", "Khôi phục 8 câu mẫu": "Restore sample questions", "Khôi phục mẫu": "Restore samples", "Kết nối Điện thoại / iPad": "Connect phone / iPad", "Làm mới phòng": "New room", "Lưu & Đóng": "Save & Close", "Nhập nhanh (Câu | A | B | C | D | A)": "Quick add (Question | A | B | C | D | A)", "Nhập nhanh (Từ | Emoji)": "Quick add (Word | Emoji)", "Nhập nội dung câu hỏi...": "Type the question...", "Nạp": "Add", "Phát âm": "Pronounce", "Quay lại": "Back", "Thủ đô Việt Nam? | Hà Nội | Huế | Đà Nẵng | Cần Thơ | A": "What colour is a banana? | yellow | blue | red | green | A", "Thử tay cầm": "Try controller", "Toàn màn hình": "Full screen", "Trạng thái càng 1": "Claw 1 status", "Trạng thái càng 2": "Claw 2 status", "Tải ảnh PNG/JPG": "Upload PNG/JPG", "Tắt lái bằng chuột": "Mouse steering off", "Tổng:": "Total:", "TỪ → HÌNH": "WORD → PICTURE", "HÌNH → TỪ": "PICTURE → WORD", "Từ vựng": "Vocabulary", "Từ vựng & Ảnh": "Vocabulary & Pictures", "Từ vựng (VD: Tiger)": "Word (e.g. Tiger)", "Xóa dấu ✓": "Clear ✓ marks", "Xếp lại bóng": "Refill the machine", "từ": "words", "Đ1": "T1", "Đ2": "T2", "🖱 Đ1": "🖱 T1", "🖱 Đ2": "🖱 T2", "Đang khởi tạo phòng kết nối...": "Creating the connection room...", "Đáp án A": "Answer A", "Đáp án B": "Answer B", "Đáp án C": "Answer C", "Đáp án D": "Answer D", "Đúng:": "Correct:", "Chơi lại từ đầu": "Restart game", "Đổi góc nhìn 3D": "Change 3D view", "Đổi từ": "Next word", "ĐỘI 1": "TEAM 1", "ĐỘI 2": "TEAM 2", "ĐỘI 1 (Xanh)": "TEAM 1 (Blue)", "ĐỘI 2 (Hồng)": "TEAM 2 (Pink)", "Đội 1": "Team 1", "Đội 2": "Team 2", "Excel (tối đa 8 câu)": "Excel (up to 40 questions)", "⬇ Tải file mẫu": "⬇ Download template", "📥 Nhập Excel": "📥 Import Excel", "Xóa tất cả câu": "Delete all questions", "Số câu tùy ý từ 1 đến 8 — các ô số 2 bên sẽ tự hiện đúng số câu.": "Any number of questions from 1 to 40 — the numbered buttons on both sides match your list.", "Đội {t}: đưa thú tới LỖ rồi bấm GẮP để thả!": "Team {t}: move it over a HOLE, then press GRAB to drop it!", "Chơi thử: Đ1 = W A S D + Space · Đ2 = Mũi tên + Enter · hoặc rê chuột rồi click": "Free play: T1 = W A S D + Space · T2 = Arrows + Enter · or move the mouse and click", "Đã tắt chơi thử": "Free play off", "+50 ĐIỂM": "+50 POINTS", "+1 LƯỢT GẮP": "+1 EXTRA GRAB", "ĐỔI ĐIỂM 2 ĐỘI!": "SWAP SCORES!", "MẤT LƯỢT!": "LOSE YOUR TURN!", "✨ THÚ HIẾM x2": "✨ RARE x2", "🏆 ĐỦ BỘ 3 {name} +100": "🏆 SET OF 3 {name} +100", "🎯 +{n} LƯỢT GẮP": "🎯 +{n} EXTRA GRAB", "Hộp quà bí ẩn": "Mystery gift", "🎁 HỘP QUÀ BÍ ẨN · ĐỘI {t}": "🎁 MYSTERY GIFT · TEAM {t}", "Gom đủ 3 con giống nhau: +100đ": "Collect 3 of the same: +100", "Rơi mất rồi!": "Dropped it!", "Hụt rồi!": "Missed!", "Đội {t} gắp hụt!": "Team {t} missed!", "Đội {t} đúng \"{w}\"! +20đ 🎉": "Team {t} got \"{w}\"! +20 🎉", "Sai rồi! Đây là \"{w}\"": "Wrong! That is \"{w}\"", "Câu {n}": "Question {n}", "CÂU {n}": "QUESTION {n}", "Chính xác! Mở khóa càng gắp cho 2 đội:": "Correct! Unlock the claws:", "Chưa chính xác!": "Not quite!", "Đang ở chế độ xem trước nội bộ (chưa có URL HTTPS). Hãy đưa file lên Cloudflare Pages rồi dán link vào ô trên để quét QR bằng ĐT/iPad, hoặc bấm \"Thử tay cầm\".": "Local preview (no HTTPS link yet). Put the game on your website and paste its link above so phones can scan the QR, or press \"Try controller\".", "Đã kết nối ✓": "Connected ✓", "Đang chạy ngoại tuyến — dùng nút \"Thử tay cầm\" để xem giao diện ĐT/iPad.": "Offline — press \"Try controller\" to see the phone controller.", "Sẵn sàng! Quét QR bằng ĐT/iPad để điều khiển từ xa.": "Ready! Scan the QR with a phone/iPad to control a claw.", "ĐT/iPad Đội {t} đã kết nối! 📱": "Team {t} phone connected! 📱", "Dùng trên Cloudflare Pages / HTTPS để kết nối ĐT/iPad thật; hiện có thể bấm \"Thử tay cầm\".": "Open the game from an HTTPS website to connect real phones; for now press \"Try controller\".", "Đã copy link tay cầm!": "Controller link copied!", "Đã cập nhật mã QR!": "QR updated!", "ĐỘI {t}": "TEAM {t}", "Tối đa 40 câu hỏi!": "Max 40 questions!", "Chơi lại từ đầu? Điểm, combo, bộ sưu tập và dấu ✓ câu hỏi sẽ được xóa.": "Restart the game? Scores, combos, albums and question ✓ marks will be cleared.", "Đã chơi lại từ đầu!": "Game restarted!", "Đã nhập {n} câu hỏi từ Excel": "Imported {n} questions from Excel", "Không tìm thấy câu hỏi nào trong file. Hãy dùng file mẫu.": "No questions found in the file. Please use the template.", "Chỉ lấy 40 câu đầu tiên": "Only the first 40 questions were kept", "Thư viện Excel chưa tải được (cần Internet).": "Excel library not loaded (needs Internet).", "Xóa toàn bộ câu hỏi?": "Delete all questions?", "Bật tiếng Anh": "Switch language"};
-      Object.assign(I18N_EN, {"Cài đặt Câu hỏi (1–8) & Từ vựng": "Questions (1–8) & Vocabulary settings", "Câu hỏi (1–8)": "Questions (1–8)", "Excel (tối đa 8 câu)": "Excel (up to 8 questions)", "Số câu tùy ý từ 1 đến 8 — các ô số 2 bên sẽ tự hiện đúng số câu.": "Any number from 1 to 8 — the number buttons on both sides adjust automatically.", "/ 8 câu": "/ 8 questions", "Khôi phục 8 câu mẫu": "Restore 8 sample questions", "Excel từ vựng (tối đa 8 từ)": "Vocabulary Excel (up to 8 words)"});
+      const I18N_EN = {"+ Thêm câu": "+ Add question", "+ Thêm từ": "+ Add word", "Bật/Tắt âm thanh": "Sound on/off", "Chơi thử": "Free play", "Chơi thử: mở khóa 2 càng, gắp không giới hạn (WASD+Space / Mũi tên+Enter / chuột)": "Free play: both claws unlocked, unlimited grabs (WASD+Space / Arrows+Enter / mouse)", "Chờ kết nối": "Waiting", "CÂU 1": "QUESTION 1", "Cài đặt câu hỏi & từ vựng": "Questions & vocabulary settings", "Cập nhật QR": "Update QR", "Dán link web Cloudflare Pages (vd: https://game.pages.dev)": "Paste the game web link (e.g. https://game.pages.dev)", "Dùng chuột lái Đội 1": "Mouse steers Team 1", "Dùng chuột lái Đội 2": "Mouse steers Team 2", "GẮP CẢ 2 ĐỘI (30s)": "BOTH TEAMS GRAB (30s)", "Khôi phục 8 câu mẫu": "Restore sample questions", "Khôi phục mẫu": "Restore samples", "Kết nối Điện thoại / iPad": "Connect phone / iPad", "Làm mới phòng": "New room", "Lưu & Đóng": "Save & Close", "Nhập nhanh (Câu | A | B | C | D | A)": "Quick add (Question | A | B | C | D | A)", "Nhập nhanh (Từ | Emoji)": "Quick add (Word | Emoji)", "Nhập nội dung câu hỏi...": "Type the question...", "Nạp": "Add", "Phát âm": "Pronounce", "Quay lại": "Back", "Thủ đô Việt Nam? | Hà Nội | Huế | Đà Nẵng | Cần Thơ | A": "What colour is a banana? | yellow | blue | red | green | A", "Thử tay cầm": "Try controller", "Toàn màn hình": "Full screen", "Trạng thái càng 1": "Claw 1 status", "Trạng thái càng 2": "Claw 2 status", "Tải ảnh PNG/JPG": "Upload PNG/JPG", "Tắt lái bằng chuột": "Mouse steering off", "Tổng:": "Total:", "TỪ → HÌNH": "WORD → PICTURE", "HÌNH → TỪ": "PICTURE → WORD", "Từ vựng": "Vocabulary", "Từ vựng & Ảnh": "Vocabulary & Pictures", "Từ vựng (VD: Tiger)": "Word (e.g. Tiger)", "Xóa dấu ✓": "Clear ✓ marks", "Xếp lại bóng": "Refill the machine", "từ": "words", "Đ1": "T1", "Đ2": "T2", "🖱 Đ1": "🖱 T1", "🖱 Đ2": "🖱 T2", "Đang khởi tạo phòng kết nối...": "Creating the connection room...", "Đáp án A": "Answer A", "Đáp án B": "Answer B", "Đáp án C": "Answer C", "Đáp án D": "Answer D", "Đúng:": "Correct:", "Chơi lại từ đầu": "Restart game", "Đổi góc nhìn 3D": "Change 3D view", "Đổi từ": "Next word", "ĐỘI 1": "TEAM 1", "ĐỘI 2": "TEAM 2", "ĐỘI 1 (Xanh)": "TEAM 1 (Blue)", "ĐỘI 2 (Hồng)": "TEAM 2 (Pink)", "Đội 1": "Team 1", "Đội 2": "Team 2", "Excel (không giới hạn câu hỏi)": "Excel (unlimited questions)", "⬇ Tải file mẫu": "⬇ Download template", "📥 Nhập Excel": "📥 Import Excel", "Xóa tất cả câu": "Delete all questions", "Số câu không giới hạn — các ô số 2 bên sẽ tự hiện đúng số câu.": "Unlimited number of questions — the numbered buttons on both sides match your list.", "Đội {t}: đưa thú tới LỖ rồi bấm GẮP để thả!": "Team {t}: move it over a HOLE, then press GRAB to drop it!", "Chơi thử: Đ1 = W A S D + Space · Đ2 = Mũi tên + Enter · hoặc rê chuột rồi click": "Free play: T1 = W A S D + Space · T2 = Arrows + Enter · or move the mouse and click", "Đã tắt chơi thử": "Free play off", "+50 ĐIỂM": "+50 POINTS", "+1 LƯỢT GẮP": "+1 EXTRA GRAB", "ĐỔI ĐIỂM 2 ĐỘI!": "SWAP SCORES!", "MẤT LƯỢT!": "LOSE YOUR TURN!", "✨ THÚ HIẾM x2": "✨ RARE x2", "🏆 ĐỦ BỘ 3 {name} +100": "🏆 SET OF 3 {name} +100", "🎯 +{n} LƯỢT GẮP": "🎯 +{n} EXTRA GRAB", "Hộp quà bí ẩn": "Mystery gift", "🎁 HỘP QUÀ BÍ ẨN · ĐỘI {t}": "🎁 MYSTERY GIFT · TEAM {t}", "Gom đủ 3 con giống nhau: +100đ": "Collect 3 of the same: +100", "Rơi mất rồi!": "Dropped it!", "Hụt rồi!": "Missed!", "Đội {t} gắp hụt!": "Team {t} missed!", "Đội {t} đúng \"{w}\"! +20đ 🎉": "Team {t} got \"{w}\"! +20 🎉", "Sai rồi! Đây là \"{w}\"": "Wrong! That is \"{w}\"", "Câu {n}": "Question {n}", "CÂU {n}": "QUESTION {n}", "Chính xác! Mở khóa càng gắp cho 2 đội:": "Correct! Unlock the claws:", "Chưa chính xác!": "Not quite!", "Đang ở chế độ xem trước nội bộ (chưa có URL HTTPS). Hãy đưa file lên Cloudflare Pages rồi dán link vào ô trên để quét QR bằng ĐT/iPad, hoặc bấm \"Thử tay cầm\".": "Local preview (no HTTPS link yet). Put the game on your website and paste its link above so phones can scan the QR, or press \"Try controller\".", "Đã kết nối ✓": "Connected ✓", "Đang chạy ngoại tuyến — dùng nút \"Thử tay cầm\" để xem giao diện ĐT/iPad.": "Offline — press \"Try controller\" to see the phone controller.", "Sẵn sàng! Quét QR bằng ĐT/iPad để điều khiển từ xa.": "Ready! Scan the QR with a phone/iPad to control a claw.", "ĐT/iPad Đội {t} đã kết nối! 📱": "Team {t} phone connected! 📱", "Dùng trên Cloudflare Pages / HTTPS để kết nối ĐT/iPad thật; hiện có thể bấm \"Thử tay cầm\".": "Open the game from an HTTPS website to connect real phones; for now press \"Try controller\".", "Đã copy link tay cầm!": "Controller link copied!", "Đã cập nhật mã QR!": "QR updated!", "ĐỘI {t}": "TEAM {t}", "Không giới hạn số câu hỏi!": "Unlimited questions!", "Chơi lại từ đầu? Điểm, combo, bộ sưu tập và dấu ✓ câu hỏi sẽ được xóa.": "Restart the game? Scores, combos, albums and question ✓ marks will be cleared.", "Đã chơi lại từ đầu!": "Game restarted!", "Đã nhập {n} câu hỏi từ Excel": "Imported {n} questions from Excel", "Không tìm thấy câu hỏi nào trong file. Hãy dùng file mẫu.": "No questions found in the file. Please use the template.", "Giữ toàn bộ câu hỏi": "All questions were kept", "Thư viện Excel chưa tải được (cần Internet).": "Excel library not loaded (needs Internet).", "Xóa toàn bộ câu hỏi?": "Delete all questions?", "Bật tiếng Anh": "Switch language"};
+      Object.assign(I18N_EN, {"Cài đặt Câu hỏi & Từ vựng": "Questions & Vocabulary settings", "Câu hỏi": "Questions", "Excel (kh\u00f4ng gi\u1edbi h\u1ea1n c\u00e2u)": "Excel (unlimited questions)", "Số câu không giới hạn — các ô số 2 bên sẽ tự hiện đúng số câu.": "Unlimited questions — the number buttons on both sides adjust automatically.", "Excel từ vựng (không giới hạn từ)": "Vocabulary Excel (unlimited words)"});
       Object.assign(I18N_EN, {"Đã giảm đồ họa để chạy mượt hơn": "Graphics lowered for smoother play"});
       Object.assign(I18N_EN, {"Mỗi bên: {n}": "Per side: {n}", "Số thú cầm ảnh mỗi bên": "Plush holding pictures per side"});
       Object.assign(I18N_EN, {"Tự đọc: BẬT": "Auto-read: ON", "Tự đọc: TẮT": "Auto-read: OFF", "Tự đọc từ mới": "Read new word aloud", "Nghĩa tiếng Việt (tùy chọn)": "Vietnamese meaning (optional)"});
-      Object.assign(I18N_EN, {"Nhạc nền": "Background music", "Câu hỏi": "Questions", "Thi từ vựng": "Vocab race", "Chính xác! Chọn đội được lên gắp:": "Correct! Choose the team that grabs:", "Chưa chính xác! Có thể chọn đội khác lên gắp:": "Not quite! You can pick another team to grab:", "Đội {t} lên gắp!": "Team {t}, your turn to grab!", "Đội {t}": "Team {t}", "{n} đội": "{n} teams", "Bộ sưu tập · Đội {t}": "Collection · Team {t}", "Sai rồi!": "Wrong!", "Đây là \"{w}\"": "That is \"{w}\"", "⚡ NHANH NHẤT!": "⚡ FASTEST!", "Tìm HÌNH đúng!": "Find the right PICTURE!", "Tìm TỪ đúng!": "Find the right WORD!", "Cần ít nhất 2 từ vựng": "Add at least 2 words", "Excel từ vựng (tối đa 8 từ)": "Vocabulary Excel (up to 40 words)", "🖼 Tải nhiều ảnh (tên file = từ)": "🖼 Upload many pictures (file name = word)", "Ảnh: dán link vào cột IMAGE URL, hoặc bấm “Tải nhiều ảnh” — tên file sẽ thành từ vựng (cat.png → cat).": "Pictures: paste links in the IMAGE URL column, or use “Upload many pictures” — the file name becomes the word (cat.png → cat).", "Đã nhập {n} từ vựng": "Imported {n} words", "Không tìm thấy từ vựng nào trong file. Hãy dùng file mẫu.": "No words found in the file. Please use the template.", "Đã thêm {n} ảnh": "Added {n} pictures", "Chọn đội đang chơi": "Choose the playing team", "Thêm đội": "Add team", "Bớt đội": "Remove team"});
+      Object.assign(I18N_EN, {"Nhạc nền": "Background music", "Câu hỏi": "Questions", "Thi từ vựng": "Vocab race", "Chính xác! Chọn đội được lên gắp:": "Correct! Choose the team that grabs:", "Chưa chính xác! Có thể chọn đội khác lên gắp:": "Not quite! You can pick another team to grab:", "Đội {t} lên gắp!": "Team {t}, your turn to grab!", "Đội {t}": "Team {t}", "{n} đội": "{n} teams", "Bộ sưu tập · Đội {t}": "Collection · Team {t}", "Sai rồi!": "Wrong!", "Đây là \"{w}\"": "That is \"{w}\"", "⚡ NHANH NHẤT!": "⚡ FASTEST!", "Tìm HÌNH đúng!": "Find the right PICTURE!", "Tìm TỪ đúng!": "Find the right WORD!", "Cần ít nhất 2 từ vựng": "Add at least 2 words", "Excel từ vựng (không giới hạn từ)": "Vocabulary Excel (unlimited words)", "🖼 Tải nhiều ảnh (tên file = từ)": "🖼 Upload many pictures (file name = word)", "Ảnh: dán link vào cột IMAGE URL, hoặc bấm “Tải nhiều ảnh” — tên file sẽ thành từ vựng (cat.png → cat).": "Pictures: paste links in the IMAGE URL column, or use “Upload many pictures” — the file name becomes the word (cat.png → cat).", "Đã nhập {n} từ vựng": "Imported {n} words", "Không tìm thấy từ vựng nào trong file. Hãy dùng file mẫu.": "No words found in the file. Please use the template.", "Đã thêm {n} ảnh": "Added {n} pictures", "Chọn đội đang chơi": "Choose the playing team", "Thêm đội": "Add team", "Bớt đội": "Remove team"});
       Object.assign(I18N_EN, {"① Câu hỏi · 1 càng": "① Questions · 1 claw", "② Thi từ vựng · 2 càng": "② Vocab race · 2 claws", "▶ Lưu & chơi chế độ ② Thi từ vựng (2 đội, 2 càng)": "▶ Save & play mode ② Vocab race (2 teams, 2 claws)", "▶ Lưu & chơi chế độ ① Câu hỏi (1 càng, nhiều đội)": "▶ Save & play mode ① Questions (1 claw, many teams)"});
       Object.assign(I18N_EN, {"Càng 1 (trái):": "Claw 1 (left):", "Càng 2 (phải):": "Claw 2 (right):", "▶ BẮT ĐẦU GẮP (30s)": "▶ START GRABBING (30s)", "Chỉ 1 đội thắng? Chọn 1 càng là đủ, càng còn lại đứng yên.": "Only one winner? Pick one claw — the other stays still.", "{names} lên gắp!": "{names}: your turn to grab!", "Càng": "Claws"});
       Object.assign(I18N_EN, {"Âm lượng": "Volume", "🔊 Âm lượng": "🔊 Volume", "🎵 Nhạc nền": "🎵 Music", "✨ Hiệu ứng": "✨ Sound effects", "Kéo về 0% để tắt hẳn.": "Drag to 0% to turn it off."});
@@ -3348,7 +3354,7 @@ img,video{max-width:100%;height:auto}
       function renderQuestionSides() {
         dom.questionColLeft.innerHTML = '';
         dom.questionColRight.innerHTML = '';
-        const n = Math.min(40, state.quizBank.length);
+        const n = state.quizBank.length;
         const leftCount = Math.ceil(n / 2);
         const rows = Math.max(5, Math.ceil(leftCount / 2));
         dom.questionColLeft.style.setProperty('--qrows', rows);
@@ -3525,13 +3531,15 @@ img,video{max-width:100%;height:auto}
         sb.querySelectorAll('[data-claws]').forEach((el) => el.addEventListener('click', () => {
           state.quizClaws = parseInt(el.dataset.claws, 10);
           try { localStorage.setItem('lg_quiz_claws', String(state.quizClaws)); } catch (e) {}
+          syncPush('lg_quiz_claws', String(state.quizClaws));
           setClaw2Active(claw2On());
           if (state.quizClaws === 1) { state.unlocked[2] = false; state.clawTeam[2] = 0; }
           updateMouseSelectorUI(); renderAlbums(); updateTeamUI();
         }));
         sb.querySelectorAll('[data-cnt]').forEach((el) => el.addEventListener('click', () => {
-          state.teamCount = Math.max(2, Math.min(10, state.teamCount + parseInt(el.dataset.cnt, 10)));
+          state.teamCount = Math.max(2, state.teamCount + parseInt(el.dataset.cnt, 10));
           try { localStorage.setItem('lg_team_count', String(state.teamCount)); } catch (e) {}
+          syncPush('lg_team_count', String(state.teamCount));
           if (state.activeTeam > state.teamCount) state.activeTeam = 1;
           renderScoreboard(); renderAlbums();
         }));
@@ -3635,7 +3643,7 @@ img,video{max-width:100%;height:auto}
         const winners = sorted.filter((r) => r.s === top);
         let sub;
         if (quiz) {
-          const total = Math.min(40, state.quizBank.length);
+          const total = state.quizBank.length;
           sub = Math.min(state.usedQuestions.size, total) + ' / ' + total + ' questions played';
         } else {
           const total = state.vocabBank.filter((v) => v && v.word).length;
@@ -3677,7 +3685,7 @@ img,video{max-width:100%;height:auto}
         });
         setInterval(() => {
           if (state._ended || state.freePlay || state.mode !== 'quiz') { state._endTick = 0; return; }
-          const n = Math.min(40, state.quizBank.length);
+          const n = state.quizBank.length;
           const idle = !state.unlocked[1] && !state.unlocked[2] && claws[1].phase === 'idle' && claws[2].phase === 'idle' &&
             dom.quizOverlay.classList.contains('hidden') && dom.teacherModal.classList.contains('hidden');
           if (n > 0 && state.usedQuestions.size >= n && idle) { state._endTick = (state._endTick || 0) + 1; if (state._endTick >= 2) showEndScreen(); }
@@ -3824,8 +3832,9 @@ img,video{max-width:100%;height:auto}
         if (inp && inp.value.trim().startsWith('http')) {
           return inp.value.trim().split('#')[0].split('?')[0];
         }
-        const href = window.location.href || '';
-        return 'https://easypeasyenglish.asia/lucky-pad/';
+        const u = new URL(window.location.href);
+        // Point at the wrapper page (plushie-claw-demo.html), which forwards the controller hash to the game.
+        return u.origin + u.pathname.replace(/\/demos\/[^/]*$/, '/plushie-claw-demo.html');
       }
 
       function getControllerUrl(teamId) {
@@ -3867,7 +3876,13 @@ img,video{max-width:100%;height:auto}
         if (!msg || typeof msg !== 'object') return;
         const tid = String(msg.team) === '2' ? 2 : 1;
         if (msg.type === 'join') {
-          const was = state.connections[tid] && state.connections[tid].open;
+          const cur = state.connections[tid];
+          // Only 2 controllers: a team slot held by another phone is not taken over.
+          if (cur && cur.open && cur.id && msg.from && cur.id !== msg.from) {
+            try { hostNet && hostNet.send({ type: 'refused', to: msg.from, reason: 'full' }); } catch (e) {}
+            return;
+          }
+          const was = cur && cur.open;
           state.connections[tid] = { open: true, id: msg.from || '' };
           updatePeerStatusUI();
           if (!was) {
@@ -4063,6 +4078,7 @@ img,video{max-width:100%;height:auto}
           langBtn.onclick = () => {
             LANG = LANG === 'en' ? 'vi' : 'en';
             try { localStorage.setItem('lg_lang', LANG); } catch (e) {}
+            syncPush('lg_lang', LANG);
             applyLangStatic(); paintLang();
           };
         }
@@ -4106,6 +4122,7 @@ img,video{max-width:100%;height:auto}
             else if (d.type === 'answer' && ctrlPc) { const pcA = ctrlPc; try { await pcA.setRemoteDescription(d.sdp); ctrlReady = true; ctrlIce.splice(0).forEach((c) => { pcA.addIceCandidate(c).catch(() => {}); }); } catch (e) {} }
             else if (d.type === 'ice' && ctrlPc && d.cand) { if (!ctrlReady) ctrlIce.push(d.cand); else { try { await ctrlPc.addIceCandidate(d.cand); } catch (e) {} } }
             else if (d.type === 'rtt-ack') onRttAck(d.t);
+            else if (d.type === 'refused') { ctrlNet.close(); setCtrlDot('off'); dom.ctrlStatusDot.title = L('Đã đủ 2 tay cầm kết nối'); }
           }
         });
         // phones that went to sleep: rejoin when the page is visible again
@@ -4459,6 +4476,7 @@ img,video{max-width:100%;height:auto}
         document.getElementById('btn-lang').addEventListener('click', () => {
           LANG = LANG === 'en' ? 'vi' : 'en';
           try { localStorage.setItem('lg_lang', LANG); } catch (e) {}
+          syncPush('lg_lang', LANG);
           applyLangStatic();
           renderQuestionSides(); renderAlbums(); updatePeerStatusUI(); updateTeamUI();
           if (dom.btnVocabDir) dom.btnVocabDir.textContent = state.vocabDir === 'word-to-img' ? L('TỪ → HÌNH') : L('HÌNH → TỪ');
@@ -4505,6 +4523,7 @@ img,video{max-width:100%;height:auto}
           pb.addEventListener('click', () => {
             state.vocabPerSide = state.vocabPerSide >= 6 ? 2 : state.vocabPerSide + 1;
             try { localStorage.setItem('lgdemo_perside_v1', String(state.vocabPerSide)); } catch (e) {}
+            syncPush('lgdemo_perside_v1', String(state.vocabPerSide));
             paintPs(); playClickSfx(); spawnBalls(); pickNextVocabTarget();
           });
         }
@@ -4593,7 +4612,6 @@ img,video{max-width:100%;height:auto}
         });
 
         dom.btnAddQuiz.addEventListener('click', () => {
-          if (state.quizBank.length >= FREE_MAX_Q) { demoLimit('q'); return; }
           const q = dom.inpQText.value.trim(), a = dom.inpQA.value.trim(), b = dom.inpQB.value.trim();
           if (!q || !a || !b) return;
           state.quizBank.push({ id: 'q_' + Date.now(), q, options: [a, b, dom.inpQC.value.trim() || '-', dom.inpQD.value.trim() || '-'], correct: parseInt(dom.inpQCorrect.value, 10) || 0 });
@@ -4606,7 +4624,6 @@ img,video{max-width:100%;height:auto}
           const lines = dom.inpQuizBulk.value.split('\n').map((l) => l.trim()).filter(Boolean);
           const mapIdx = { A: 0, B: 1, C: 2, D: 3 };
           lines.forEach((line, i) => {
-            if (state.quizBank.length >= FREE_MAX_Q) { demoLimit('q'); return; }
             const p = line.split('|').map((x) => x.trim());
             if (p.length >= 6) state.quizBank.push({ id: 'qb_' + Date.now() + '_' + i, q: p[0], options: [p[1], p[2], p[3], p[4]], correct: mapIdx[p[5].toUpperCase()] ?? 0 });
           });
@@ -4629,7 +4646,7 @@ img,video{max-width:100%;height:auto}
           ws['!cols'] = [{ wch: 5 }, { wch: 46 }, { wch: 18 }, { wch: 18 }, { wch: 18 }, { wch: 18 }, { wch: 10 }, { wch: 26 }, { wch: 18 }, { wch: 18 }, { wch: 18 }, { wch: 18 }];
           const guide = XLSX.utils.aoa_to_sheet([
             ['HƯỚNG DẪN / GUIDE'],
-            ['- Mỗi dòng là 1 câu hỏi, tối đa 40 câu. / One question per row, up to 40.'],
+            ['- Mỗi dòng là 1 câu hỏi, không giới hạn số câu. / One question per row, no limit.'],
             ['- Cần ít nhất 2 đáp án (A, B). C và D có thể để trống. / At least A and B; C and D may be blank.'],
             ['- Cột CORRECT ghi A, B, C hoặc D (hoặc gõ đúng nội dung đáp án). / CORRECT = A, B, C or D (or the answer text).'],
             ['- Cột ảnh (QUESTION IMAGE, IMAGE A-D) có thể để trống; dán link ảnh https://… hoặc dùng nút Từ thư viện. / Image columns are optional: paste an https:// image link, or use From Library.'],
@@ -4646,7 +4663,7 @@ img,video{max-width:100%;height:auto}
           const norm = (v) => String(v == null ? '' : v).trim();
           const okImg = (v) => { v = norm(v); return (/^data:image\//i.test(v) || /^https:\/\//i.test(v)) ? v : ''; };
           let hr = -1, qc = -1, oc = [-1, -1, -1, -1], cc = -1, qic = -1, oic = [-1, -1, -1, -1];
-          for (let r = 0; r < Math.min(aoa.length, 10) && hr < 0; r++) {
+          for (let r = 0; r < aoa.length && hr < 0; r++) {
             const row = (aoa[r] || []).map((x) => norm(x).toLowerCase());
             const q = row.findIndex((x) => !/image|ảnh|hình/.test(x) && (/^(question|câu hỏi|cau hoi|câu hỏi \/ question)$/.test(x) || /question/.test(x) || /câu hỏi/.test(x)));
             if (q < 0) continue;
@@ -4695,7 +4712,6 @@ img,video{max-width:100%;height:auto}
               const aoa = XLSX.utils.sheet_to_json(wb.Sheets[name], { header: 1, defval: '' });
               let list = parseQuizRows(aoa);
               if (!list.length) { showToast(L('Không tìm thấy câu hỏi nào trong file. Hãy dùng file mẫu.'), 'error'); return; }
-              if (list.length > FREE_MAX_Q) { list = list.slice(0, FREE_MAX_Q); setTimeout(() => demoLimit('q'), 600); }
               state.quizBank = list;
               state.usedQuestions.clear();
               saveStorage('lgdemo_quiz_v1', state.quizBank);
@@ -4712,7 +4728,6 @@ img,video{max-width:100%;height:auto}
         (function () {
           const kb = document.getElementById('btn-kho-quiz');
           if (!kb) return;
-          if (window.__EPE_MEMBERSHIP_LOCKED__) { kb.remove(); return; }
           kb.addEventListener('click', () => { try { parent.postMessage({ type: 'epe-kho-open', game: 'plushie-claw-demo' }, '*'); } catch (e) {} });
           const csvRows = (txt) => {
             const rows = []; let row = [], f = '', qt = false; const t = String(txt).replace(/^﻿/, '');
@@ -4731,7 +4746,6 @@ img,video{max-width:100%;height:auto}
               let list = parseQuizRows(csvRows(d.csv));
               if (!list.length) { showToast(L('Không tìm thấy câu hỏi nào trong file. Hãy dùng file mẫu.'), 'error'); return; }
               if (d.mode === 'append') list = state.quizBank.concat(list);
-              if (list.length > FREE_MAX_Q) { list = list.slice(0, FREE_MAX_Q); setTimeout(() => demoLimit('q'), 600); }
               state.quizBank = list;
               state.usedQuestions.clear();
               saveStorage('lgdemo_quiz_v1', state.quizBank);
@@ -4773,7 +4787,7 @@ img,video{max-width:100%;height:auto}
           ws['!cols'] = [{ wch: 5 }, { wch: 22 }, { wch: 60 }, { wch: 8 }];
           const guide = XLSX.utils.aoa_to_sheet([
             ['HƯỚNG DẪN / GUIDE'],
-            ['- Mỗi dòng 1 từ, tối đa 40 từ. / One word per row, up to 40.'],
+            ['- Mỗi dòng 1 từ, không giới hạn số từ. / One word per row, no limit.'],
             ['- IMAGE URL: link ảnh (https://...). Không có ảnh thì dùng EMOJI. / Picture link, or an emoji if no picture.'],
             ['- Có thể tải ảnh từ máy bằng nút "Tải nhiều ảnh" trong game. / You can also upload pictures with "Upload many pictures".']
           ]);
@@ -4796,7 +4810,7 @@ img,video{max-width:100%;height:auto}
               const aoa = XLSX.utils.sheet_to_json(wb.Sheets[name], { header: 1, defval: '' });
               const norm = (v) => String(v == null ? '' : v).trim();
               let hr = -1, wc = 1, ic = 2, ec = 3;
-              for (let r = 0; r < Math.min(10, aoa.length); r++) {
+              for (let r = 0; r < aoa.length; r++) {
                 const row = (aoa[r] || []).map((x) => norm(x).toLowerCase());
                 const w = row.findIndex((x) => /^(word|từ|từ vựng|vocab|vocabulary)$/.test(x) || /word/.test(x));
                 if (w < 0) continue;
@@ -4806,7 +4820,7 @@ img,video{max-width:100%;height:auto}
                 break;
               }
               const list = [];
-              for (let r = hr + 1; r < aoa.length && list.length < FREE_MAX_V; r++) {
+              for (let r = hr + 1; r < aoa.length; r++) {
                 const row = aoa[r] || [];
                 const word = norm(row[wc]);
                 if (!word) continue;
@@ -4829,7 +4843,6 @@ img,video{max-width:100%;height:auto}
           e.target.value = '';
           let added = 0;
           for (const f of files) {
-            if (state.vocabBank.length >= FREE_MAX_V) { demoLimit('v'); break; }
             const data = await shrinkImage(f);
             if (!data) continue;
             const word = f.name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' ').replace(/^\d+\s*/, '').trim() || f.name;
@@ -4851,7 +4864,7 @@ img,video{max-width:100%;height:auto}
 
         dom.btnResetUsed.addEventListener('click', () => { state.usedQuestions.clear(); renderQuestionSides(); });
         dom.btnResetQuiz.addEventListener('click', () => {
-          state.quizBank = JSON.parse(JSON.stringify(DEFAULT_QUIZ)).slice(0, FREE_MAX_Q);
+          state.quizBank = JSON.parse(JSON.stringify(DEFAULT_QUIZ));
           saveStorage('lgdemo_quiz_v1', state.quizBank);
           renderTeacherLists();
         });
@@ -4864,7 +4877,6 @@ img,video{max-width:100%;height:auto}
         dom.btnAddVocab.addEventListener('click', () => {
           const w = dom.inpVWord.value.trim();
           if (!w) return;
-          if (state.vocabBank.length >= FREE_MAX_V) { demoLimit('v'); return; }
           const _va = (window.EPEVoice && EPEVoice.get(dom.inpVWord)) || null; /* PLUSHIE_KOKORO_V412105 */
           state.vocabBank.push({ id: 'v_' + Date.now(), word: w, audio: _va ? _va.audio : '', audioText: _va ? _va.text : '', emoji: dom.inpVEmoji.value.trim() || '⭐', image: state.pendingImageDataUrl, vi: ((document.getElementById('inp-v-vi') || {}).value || '').trim().slice(0, 80) /* PLUSHIE_VI_V412102 */ });
           saveStorage('lgdemo_vocab_v1', state.vocabBank);
@@ -4877,7 +4889,6 @@ img,video{max-width:100%;height:auto}
         dom.btnImportVocabBulk.addEventListener('click', () => {
           dom.inpVocabBulk.value.split('\n').map((l) => l.trim()).filter(Boolean).forEach((l, i) => {
             const p = l.split('|').map((x) => x.trim());
-            if (p[0] && state.vocabBank.length >= FREE_MAX_V) { demoLimit('v'); return; }
             if (p[0]) state.vocabBank.push({ id: 'vb_' + Date.now() + '_' + i, word: p[0], emoji: p[1] || '🌟', image: null });
           });
           saveStorage('lgdemo_vocab_v1', state.vocabBank);

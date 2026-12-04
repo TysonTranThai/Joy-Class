@@ -481,7 +481,7 @@
    ],
    "optionCount": 4,
    "minOptions": 2,
-   "maxQuestions": 8,
+   "maxQuestions": 0,
    "append": true,
    "images": true
   },

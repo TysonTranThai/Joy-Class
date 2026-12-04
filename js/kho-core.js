@@ -175,29 +175,6 @@
     return { items: [], warnings: [], error: 'No sheet with a valid question table was found (looking for Question, A, B… and Correct).' };
   }
 
-  async function toWebp(buffer, ext, maxSide) {
-    const mime = { png: 'image/png', jpeg: 'image/jpeg', jpg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp' }[String(ext).toLowerCase()] || 'image/png';
-    const bmp = await createImageBitmap(new Blob([buffer], { type: mime }));
-    let scale = Math.min(1, (maxSide || 800) / Math.max(bmp.width, bmp.height));
-    for (let attempt = 0; attempt < 5; attempt++) {
-      const w = Math.max(1, Math.round(bmp.width * scale)), h = Math.max(1, Math.round(bmp.height * scale));
-      const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
-      cv.getContext('2d').drawImage(bmp, 0, 0, w, h);
-      const blob = await new Promise(res => cv.toBlob(res, 'image/webp', 0.8 - attempt * 0.1));
-      if (blob && blob.size <= 580 * 1024) return blob;
-      scale *= 0.8;
-    }
-    throw new Error('Image is too large even after compression');
-  }
-
-  async function uploadImage(token, blob) {
-    if (/(^|\.)github\.io$/.test(location.hostname)) throw new Error('Image upload is not available on GitHub Pages. Please use the main Joy Class site.');
-    const r = await fetch('/api/kho-image', { method: 'POST', headers: { Authorization: 'Bearer ' + token, 'Content-Type': blob.type }, body: blob });
-    const j = await r.json().catch(() => ({}));
-    if (!r.ok || !j.url) throw new Error('Image upload failed (' + r.status + '): ' + (j.error || 'unknown'));
-    return j.url;
-  }
-
   const IMG_PX = 96;
   async function exportXlsx(ExcelJS, cfg, items, ctx) {
     const rows = globalThis.EPEExport.buildRows(cfg, items, ctx);
@@ -240,5 +217,5 @@
     cache.set(url, p); return p;
   }
 
-  return { headerKind, findHeader, parseRows, attachImages, toCsv, parseImageName, applyImageFiles, missingPictures, entriesFromZip, toStored, compatibility, readWorkbook, toWebp, uploadImage, exportXlsx };
+  return { headerKind, findHeader, parseRows, attachImages, toCsv, parseImageName, applyImageFiles, missingPictures, entriesFromZip, toStored, compatibility, readWorkbook, exportXlsx };
 });

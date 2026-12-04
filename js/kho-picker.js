@@ -27,13 +27,12 @@
 
   async function client() {
     if (sb) return sb;
-    if (/(^|\.)github\.io$/.test(location.hostname)) throw new Error('The Question Library is not available on GitHub Pages. Please use the main Joy Class site to open it.');
     const conf = window.EPE_SUPABASE_CONFIG;
     if (!window.supabase && navigator.onLine !== false) {
       await new Promise(res => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2'; s.onload = s.onerror = res; document.head.appendChild(s); });
     }
     if (!window.supabase || !conf) throw new Error('The library needs an internet connection. Please connect and try again.');
-    sb = window.supabase.createClient(conf.url, conf.publishableKey, { auth: { persistSession: true, autoRefreshToken: false, detectSessionInUrl: false, storageKey: 'epe-member-auth-v1' } });
+    sb = window.supabase.createClient(conf.url, conf.publishableKey, { auth: { persistSession: true, autoRefreshToken: false, detectSessionInUrl: false } });
     return sb;
   }
 
@@ -105,7 +104,6 @@
       /* Anh trong kho la duong dan /api/kho-image?k=...; game chi nhan anh nhung san (data:image) -> tai ve, thu nho, doi sang base64 */
       const toData = async (u) => {
         if (!u || /^data:/.test(u)) return u || '';
-        if (/(^|\.)github\.io$/.test(location.hostname)) throw new Error('Library images are not available on GitHub Pages. Please use the main Joy Class site.');
         const r = await fetch(u); if (!r.ok) throw new Error('Cannot load image (' + r.status + ')');
         const bmp = await createImageBitmap(await r.blob()); const sc = Math.min(1, 360 / Math.max(bmp.width, bmp.height));
         const cv = document.createElement('canvas'); cv.width = Math.max(1, Math.round(bmp.width * sc)); cv.height = Math.max(1, Math.round(bmp.height * sc));
