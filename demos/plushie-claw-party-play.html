@@ -769,9 +769,9 @@ img,video{max-width:100%;height:auto}
       <button id="btn-lang" type="button" title="Bật tiếng Anh" class="pink-glass px-3 py-2 rounded-full hover:bg-white/25 text-white text-xs font-black shadow-lg transition">🌐 VI</button>
 
       <!-- Free play / test mode -->
-      <button id="btn-free-play" type="button" title="Chơi thử: mở khóa 2 càng, gắp không giới hạn (WASD+Space / Mũi tên+Enter / chuột)" class="pink-glass px-3 py-2 rounded-full hover:bg-white/25 text-white shadow-lg flex items-center gap-1.5 transition">
+      <button id="btn-free-play" type="button" title="Free Play: chơi ngay, không cần trả lời câu hỏi (WASD+Space / Mũi tên+Enter / chuột)" class="pink-glass px-3 py-2 rounded-full hover:bg-white/25 text-white shadow-lg flex items-center gap-1.5 transition">
         <i data-lucide="gamepad-2" class="w-4 h-4 text-amber-200"></i>
-        <span class="text-xs font-black">Chơi thử</span>
+        <span class="text-xs font-black">Free Play</span>
       </button>
 
       <!-- Phone / iPad QR Connect -->
@@ -3071,20 +3071,20 @@ img,video{max-width:100%;height:auto}
           updateTeamUI();
           showToast(L('Chơi thử: Đ1 = W A S D + Space · Đ2 = Mũi tên + Enter · hoặc rê chuột rồi click'), 'info');
         } else {
-          unlockClaws(false, false);
-          showToast(L('Đã tắt chơi thử'), 'info');
+          unlockClaws(state.mode === 'vocab', state.mode === 'vocab');
+          showToast(L('Đã tắt Free Play'), 'info');
         }
       }
 
       function unlockClaws(t1, t2, seconds = 20) {
-        if (state.freePlay && !(t1 || t2)) { state.freePlay = false; updateFreePlayBtn(); }
+        if (state.freePlay) { t1 = true; t2 = true; }
         state.unlocked[1] = t1;
         state.unlocked[2] = t2;
         state.grabQuota[1] = t1 ? 1 : 0;
         state.grabQuota[2] = t2 ? 1 : 0;
         clearInterval(state.timerHandle);
 
-        if ((t1 || t2) && state.mode === 'quiz') {
+        if ((t1 || t2) && state.mode === 'quiz' && !state.freePlay) {
           state.timerSec = seconds;
           dom.timerValue.textContent = state.timerSec + 's';
           dom.timerPill.classList.remove('hidden');
@@ -3375,6 +3375,7 @@ img,video{max-width:100%;height:auto}
       function openQuestionByIndex(idx) {
         const qObj = state.quizBank[idx];
         if (!qObj) return;
+        if (state.freePlay) { showToast(L('Đang Free Play: tắt Free Play để trả lời câu hỏi'), 'info'); return; }
         ensureAudio();
         SFX('qopen', 0.9) || playClickSfx();
         state.usedQuestions.add(idx);
@@ -3696,6 +3697,7 @@ img,video{max-width:100%;height:auto}
       function switchMode(newMode) {
         state._vocabDeck = null; _epeEndHide();
         state.mode = newMode;
+        if (newMode !== 'quiz' && state.freePlay) { state.freePlay = false; updateFreePlayBtn(); }
         [1, 2].forEach((tid) => { claws[tid].phase = 'idle'; claws[tid].cableLen = claws[tid].minCable; claws[tid].grabbedBall = null; claws[tid].pendingDrop = false; });
         clearInterval(state.timerHandle);
         clearTeamFx(0);
@@ -4483,7 +4485,7 @@ img,video{max-width:100%;height:auto}
         });
 
         const btnFree = document.getElementById('btn-free-play');
-        if (btnFree) btnFree.addEventListener('click', () => { ensureAudio(); setFreePlay(!state.freePlay); });
+        if (btnFree) btnFree.addEventListener('click', () => { ensureAudio(); if (!state.freePlay && state.mode !== 'quiz') switchMode('quiz'); setFreePlay(!state.freePlay); });
 
         dom.btnMouseT1.addEventListener('click', () => { state.mouseControlTeam = 1; updateMouseSelectorUI(); });
         dom.btnMouseT2.addEventListener('click', () => { state.mouseControlTeam = 2; updateMouseSelectorUI(); });
