@@ -1,0 +1,512 @@
+{
+ "_note": "Chi gom game da XAC NHAN tieu de cot tu template nhung san trong game. Game chua xac nhan nam o 'pending'.",
+ "kind": "mcq",
+ "games": {
+  "homeward-dash": {
+   "label": "Homeward Dash",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Answer",
+    "Question Image"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 100,
+   "append": true,
+   "images": true
+  },
+  "answer-racer": {
+   "label": "Answer Racer",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Answer",
+    "Question Image"
+   ],
+   "optionCount": 4,
+   "minOptions": 3,
+   "maxQuestions": 100,
+   "append": true,
+   "images": true
+  },
+  "bubble-pop": {
+   "label": "Bubble Pop Battle",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "NO",
+    "QUESTION",
+    "A",
+    "B",
+    "C",
+    "D",
+    "CORRECT",
+    "QUESTION IMAGE",
+    "IMAGE A",
+    "IMAGE B",
+    "IMAGE C",
+    "IMAGE D"
+   ],
+   "optionCount": 4,
+   "append": true,
+   "images": true
+  },
+  "food-slash": {
+   "label": "Food Slash Quiz",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "NO",
+    "QUESTION",
+    "A",
+    "B",
+    "C",
+    "D",
+    "CORRECT",
+    "QUESTION IMAGE",
+    "IMAGE A",
+    "IMAGE B",
+    "IMAGE C",
+    "IMAGE D"
+   ],
+   "optionCount": 4,
+   "append": true,
+   "images": true
+  },
+  "bouncy-dumpling": {
+   "label": "Bouncy Dumpling",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "NO",
+    "QUESTION",
+    "A",
+    "B",
+    "C",
+    "D",
+    "CORRECT",
+    "Question Image",
+    "Image A",
+    "Image B",
+    "Image C",
+    "Image D"
+   ],
+   "optionCount": 4,
+   "append": true,
+   "images": true
+  },
+  "keep-it-or-give-it": {
+   "label": "Keep It or Give It",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "No",
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Correct",
+    "Question Image",
+    "Image A",
+    "Image B",
+    "Image C",
+    "Image D"
+   ],
+   "optionCount": 4,
+   "append": true,
+   "images": true
+  },
+  "exploding-kitten": {
+   "label": "Exploding Kitten",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Correct",
+    "Explanation",
+    "Question Image",
+    "Image A",
+    "Image B",
+    "Image C",
+    "Image D"
+   ],
+   "optionCount": 4,
+   "append": true,
+   "images": true
+  },
+  "clawberry-land": {
+   "label": "Clawberry Land",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "ID",
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Correct",
+    "Points",
+    "Question Image"
+   ],
+   "optionCount": 4,
+   "pointsDefault": 1,
+   "pointsRange": [
+    1,
+    5
+   ],
+   "maxQuestions": 15,
+   "images": true
+  },
+  "golden-bell": {
+   "label": "Rung chuong vang (Golden Bell)",
+   "sheet": "Questions",
+   "headers": [
+    "No.",
+    "Question",
+    "Option A",
+    "Option B",
+    "Option C",
+    "Option D",
+    "Correct Answer"
+   ],
+   "optionCount": 4,
+   "minOptions": 2
+  },
+  "dental-croc": {
+   "label": "Dental Croc",
+   "sheet": "Questions",
+   "headers": [
+    "STT",
+    "Bài học / Lesson",
+    "Câu hỏi / Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Đáp án đúng / Correct",
+    "Question Image",
+    "Image A",
+    "Image B",
+    "Image C",
+    "Image D"
+   ],
+   "optionCount": 4,
+   "lessonColumn": true,
+   "images": true
+  },
+  "car-racing": {
+   "label": "Car Racing",
+   "sheet": "Questions",
+   "headers": [
+    "NO",
+    "QUESTION",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "CORRECT"
+   ],
+   "optionCount": 8,
+   "minOptions": 2
+  },
+  "rainbow-climb": {
+   "label": "Rainbow Climb",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Answer",
+    "Image URL (optional)"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 100,
+   "images": true
+  },
+  "sharky-claw": {
+   "label": "Sharky Claw",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "No",
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Correct Answer",
+    "Explanation",
+    "Question Image",
+    "Image A",
+    "Image B",
+    "Image C",
+    "Image D"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 15,
+   "images": true
+  },
+  "squid-tug-of-war": {
+   "label": "Squid Game Tug of War",
+   "sheet": "Questions",
+   "headers": [
+    "Envelope",
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Correct",
+    "Question Image",
+    "Image A",
+    "Image B",
+    "Image C",
+    "Image D"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 10,
+   "images": true
+  },
+  "exploding-christmas": {
+   "label": "Exploding Christmas",
+   "sheet": "Questions",
+   "headers": [
+    "No",
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Correct",
+    "Question Image"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 26,
+   "images": true,
+   "append": true
+  },
+  "cluck-wars": {
+   "label": "Cluck Wars",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Correct",
+    "Explanation",
+    "Question Image",
+    "Image A",
+    "Image B",
+    "Image C",
+    "Image D"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 15,
+   "images": true
+  },
+  "salad-chef": {
+   "label": "Salad Chef Challenge",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Correct",
+    "Question Image"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 20,
+   "images": true
+  },
+  "board-quest": {
+   "label": "Board Quest",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Answer",
+    "Question Image"
+   ],
+   "optionCount": 4,
+   "images": true
+  },
+  "neighbor-prank": {
+   "label": "Neighbor Prank",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "Option A",
+    "Option B",
+    "Option C",
+    "Option D",
+    "Correct",
+    "Question Image",
+    "Image A",
+    "Image B",
+    "Image C",
+    "Image D"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 20,
+   "images": true
+  },
+  "snap-and-guess": {
+   "label": "Snap and Guess",
+   "sheet": "Quiz",
+   "headers": [
+    "question",
+    "option1",
+    "option2",
+    "option3",
+    "option4",
+    "correct",
+    "question_image",
+    "option1_image",
+    "option2_image",
+    "option3_image",
+    "option4_image"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 300,
+   "images": true
+  },
+  "jump-left-right": {
+   "label": "Jump Left or Right",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "Correct",
+    "Image A",
+    "Image B"
+   ],
+   "optionCount": 2,
+   "maxQuestions": 200,
+   "images": true
+  },
+  "bear-cookie-pocky": {
+   "label": "Bear Cookie Pocky",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Answer",
+    "Question Image"
+   ],
+   "optionCount": 4,
+   "minOptions": 2,
+   "maxQuestions": 20,
+   "images": true
+  },
+  "pet-land": {
+   "label": "Pet Land",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "A",
+    "B",
+    "C",
+    "D",
+    "Answer",
+    "Question Image"
+   ],
+   "optionCount": 4,
+   "maxQuestions": 100,
+   "append": true,
+   "images": true
+  },
+  "plushie-claw": {
+   "label": "Plushie Claw Party",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "NO",
+    "QUESTION",
+    "A",
+    "B",
+    "C",
+    "D",
+    "CORRECT",
+    "QUESTION IMAGE",
+    "IMAGE A",
+    "IMAGE B",
+    "IMAGE C",
+    "IMAGE D"
+   ],
+   "optionCount": 4,
+   "minOptions": 2,
+   "maxQuestions": 40,
+   "append": true,
+   "images": true
+  },
+  "plushie-claw-demo": {
+   "label": "Plushie Claw Party (free demo)",
+   "sheet": "QUESTIONS",
+   "headers": [
+    "NO",
+    "QUESTION",
+    "A",
+    "B",
+    "C",
+    "D",
+    "CORRECT",
+    "QUESTION IMAGE",
+    "IMAGE A",
+    "IMAGE B",
+    "IMAGE C",
+    "IMAGE D"
+   ],
+   "optionCount": 4,
+   "minOptions": 2,
+   "maxQuestions": 8,
+   "append": true,
+   "images": true
+  },
+  "speaking-diary": {
+   "label": "Speaking Diary",
+   "sheet": "Questions",
+   "headers": [
+    "Question",
+    "Question Image"
+   ],
+   "optionCount": 8,
+   "minOptions": 1,
+   "maxQuestions": 100,
+   "append": true,
+   "images": true
+  }
+ },
+ "pending": {
+  "_why": "Co mang tieu de trong code nhung chua xac nhan la template Excel that (hoac chua biet ten sheet). Can file Excel mau tai tu game.",
+  "qa_image_games (Hidden Picture, Shin Fart, Slide Down, Sneaky Burglar)": [
+   "question",
+   "answer",
+   "question_image",
+   "answer_image"
+  ],
+  "vocab_games (Meteor, Dress Up Friends, Draw and Guess...)": "chua xac nhan cot"
+ }
+}
