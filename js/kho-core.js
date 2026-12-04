@@ -191,6 +191,7 @@
   }
 
   async function uploadImage(token, blob) {
+    if (/(^|\.)github\.io$/.test(location.hostname)) throw new Error('Image upload is not available on GitHub Pages. Please use the main Joy Class site.');
     const r = await fetch('/api/kho-image', { method: 'POST', headers: { Authorization: 'Bearer ' + token, 'Content-Type': blob.type }, body: blob });
     const j = await r.json().catch(() => ({}));
     if (!r.ok || !j.url) throw new Error('Image upload failed (' + r.status + '): ' + (j.error || 'unknown'));
